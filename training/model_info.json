@@ -1,0 +1,57 @@
+{
+  "version": 2,
+  "model_type": "binary \u2014 will pit in next 3 laps",
+  "features": [
+    "compound",
+    "tyre_age",
+    "lap_in_stint",
+    "laps_to_cliff",
+    "cliff_pct",
+    "lap_delta_from_median",
+    "deg_rate_3",
+    "deg_rate_5",
+    "deg_rate_8",
+    "s3_delta",
+    "track_temp",
+    "thermal_stress",
+    "sc_active",
+    "race_pct",
+    "laps_remaining",
+    "recent_fastest_lap"
+  ],
+  "precision_will_pit": 0.2525,
+  "recall_will_pit": 0.788,
+  "f1_will_pit": 0.3824,
+  "roc_auc": 0.8341,
+  "accuracy": 0.7417,
+  "confusion_matrix": [
+    [
+      11751,
+      4204
+    ],
+    [
+      382,
+      1420
+    ]
+  ],
+  "feature_importance": {
+    "cliff_pct": 0.12584464251995087,
+    "laps_to_cliff": 0.10022854804992676,
+    "s3_delta": 0.0982959121465683,
+    "laps_remaining": 0.07710373401641846,
+    "race_pct": 0.07185379415750504,
+    "tyre_age": 0.07103321701288223,
+    "sc_active": 0.06339744478464127,
+    "lap_in_stint": 0.05949399247765541,
+    "track_temp": 0.05110742151737213,
+    "compound": 0.05050694942474365,
+    "lap_delta_from_median": 0.04821252077817917,
+    "thermal_stress": 0.0451616607606411,
+    "deg_rate_8": 0.0388825349509716,
+    "deg_rate_5": 0.03576095402240753,
+    "deg_rate_3": 0.0331733413040638,
+    "recent_fastest_lap": 0.029943285509943962
+  },
+  "train_races": 41,
+  "test_races": 19
+}

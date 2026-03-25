@@ -1,0 +1,10 @@
+f1_cache/ 
+training/xgboost-model 
+training/model.tar.gz 
+training/scaler_params.json 
+lambda_code.zip 
+layer1.zip 
+layer2.zip 
+lambda/layer1/ 
+lambda/layer2/ 
+lambda/packages/ 
